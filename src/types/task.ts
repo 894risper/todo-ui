@@ -9,3 +9,9 @@ export type Task ={
     dueDate: Date | null;
     createdAt: Date;
 }
+export type NewTask={
+    title: string;
+    description?: string |null;
+    priority: Priority;
+    dueDate?: Date | null;
+}
